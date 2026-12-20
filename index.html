@@ -15,6 +15,13 @@
 </head>
 <body>
 
+<!-- Ambient layers respond to page scroll for a restrained parallax effect. -->
+<div class="scroll-atmosphere" aria-hidden="true">
+  <span class="atmosphere-orb atmosphere-orb-one"></span>
+  <span class="atmosphere-orb atmosphere-orb-two"></span>
+  <span class="atmosphere-grid"></span>
+</div>
+
 <!-- scanline / crt overlay -->
 <div class="crt-overlay" aria-hidden="true"></div>
 
@@ -94,18 +101,9 @@
         for their next certification exam.
       </p>
       <div class="about-stats">
-        <div class="stat">
-          <span class="stat-num">4+</span>
-          <span class="stat-label">Years in Security &amp; Infra Support</span>
-        </div>
-        <div class="stat">
-          <span class="stat-num">4</span>
-          <span class="stat-label">Active Certifications</span>
-        </div>
-        <div class="stat">
-          <span class="stat-num">2</span>
-          <span class="stat-label">Enterprise Environments Secured</span>
-        </div>
+        <div class="stat"><span class="stat-num">4+</span><span class="stat-label">Years in Security &amp; Infra Support</span></div>
+        <div class="stat"><span class="stat-num">4</span><span class="stat-label">Active Certifications</span></div>
+        <div class="stat"><span class="stat-num">2</span><span class="stat-label">Enterprise Environments Secured</span></div>
       </div>
     </div>
   </div>
@@ -115,48 +113,11 @@
 <section class="section section-alt" id="skills">
   <p class="section-cmd">$ ls -la /skills/</p>
   <h2 class="section-title"><span class="red">Technical</span> Arsenal</h2>
-
   <div class="skills-grid">
-    <div class="skill-card">
-      <h3 class="skill-cat">Endpoint &amp; EDR</h3>
-      <ul>
-        <li>Kaspersky Next EDR</li>
-        <li>Sophos Endpoint (in progress)</li>
-        <li>Patch &amp; Vulnerability Management</li>
-        <li>JAMF (in progress)</li>
-        <li>Threat Detection &amp; Response</li>
-      </ul>
-    </div>
-    <div class="skill-card">
-      <h3 class="skill-cat">SOC &amp; Offensive Security</h3>
-      <ul>
-        <li>SOC Monitoring &amp; Triage</li>
-        <li>VAPT Fundamentals (CEH v11)</li>
-        <li>Incident Response Workflows</li>
-        <li>Log Analysis</li>
-        <li>Fortinet Firewall (in progress)</li>
-      </ul>
-    </div>
-    <div class="skill-card">
-      <h3 class="skill-cat">Cloud &amp; Identity</h3>
-      <ul>
-        <li>Microsoft 365 Security</li>
-        <li>Azure AD / Entra ID (SC-300)</li>
-        <li>Security Fundamentals (SC-900)</li>
-        <li>AWS Security Basics (in progress)</li>
-        <li>Identity &amp; Access Management</li>
-      </ul>
-    </div>
-    <div class="skill-card">
-      <h3 class="skill-cat">Infrastructure &amp; Support</h3>
-      <ul>
-        <li>Healthcare IT Infrastructure</li>
-        <li>Technical Support &amp; Escalations</li>
-        <li>Large-Scale Endpoint Management</li>
-        <li>Documentation &amp; SOPs</li>
-        <li>Cross-Team Troubleshooting</li>
-      </ul>
-    </div>
+    <div class="skill-card"><h3 class="skill-cat">Endpoint &amp; EDR</h3><ul><li>Kaspersky Next EDR</li><li>Sophos Endpoint (in progress)</li><li>Patch &amp; Vulnerability Management</li><li>JAMF (in progress)</li><li>Threat Detection &amp; Response</li></ul></div>
+    <div class="skill-card"><h3 class="skill-cat">SOC &amp; Offensive Security</h3><ul><li>SOC Monitoring &amp; Triage</li><li>VAPT Fundamentals (CEH v11)</li><li>Incident Response Workflows</li><li>Log Analysis</li><li>Fortinet Firewall (in progress)</li></ul></div>
+    <div class="skill-card"><h3 class="skill-cat">Cloud &amp; Identity</h3><ul><li>Microsoft 365 Security</li><li>Azure AD / Entra ID (SC-300)</li><li>Security Fundamentals (SC-900)</li><li>AWS Security Basics (in progress)</li><li>Identity &amp; Access Management</li></ul></div>
+    <div class="skill-card"><h3 class="skill-cat">Infrastructure &amp; Support</h3><ul><li>Healthcare IT Infrastructure</li><li>Technical Support &amp; Escalations</li><li>Large-Scale Endpoint Management</li><li>Documentation &amp; SOPs</li><li>Cross-Team Troubleshooting</li></ul></div>
   </div>
 </section>
 
@@ -164,40 +125,17 @@
 <section class="section" id="experience">
   <p class="section-cmd">$ history | tail -n 2</p>
   <h2 class="section-title"><span class="red">Work</span> Experience</h2>
-
   <div class="timeline">
-    <div class="timeline-item">
-      <div class="timeline-marker"></div>
-      <div class="timeline-body">
-        <div class="timeline-head">
-          <h3>Technical Support Engineer</h3>
-          <span class="timeline-date">Current</span>
-        </div>
-        <p class="timeline-org">LTM &mdash; Healthcare Infrastructure</p>
-        <p>
-          Supporting critical healthcare IT infrastructure, focused on system reliability,
-          security hygiene, and rapid incident resolution in an environment where uptime
-          and data protection are non-negotiable.
-        </p>
-      </div>
-    </div>
-
-    <div class="timeline-item">
-      <div class="timeline-marker"></div>
-      <div class="timeline-body">
-        <div class="timeline-head">
-          <h3>Technical Support Engineer</h3>
-          <span class="timeline-date">~2.5 Years</span>
-        </div>
-        <p class="timeline-org">Ecaps</p>
-        <p>
-          Managed <strong class="white">Kaspersky EDR</strong> deployment and tuning across a
-          large endpoint fleet, ran <strong class="white">patch management</strong> cycles to
-          close vulnerability windows, and administered <strong class="white">Microsoft 365
-          security</strong> controls including identity and threat protection policies.
-        </p>
-      </div>
-    </div>
+    <div class="timeline-item"><div class="timeline-marker"></div><div class="timeline-body">
+      <div class="timeline-head"><h3>Technical Support Engineer</h3><span class="timeline-date">Current</span></div>
+      <p class="timeline-org">LTM &mdash; Healthcare Infrastructure</p>
+      <p>Supporting critical healthcare IT infrastructure, focused on system reliability, security hygiene, and rapid incident resolution in an environment where uptime and data protection are non-negotiable.</p>
+    </div></div>
+    <div class="timeline-item"><div class="timeline-marker"></div><div class="timeline-body">
+      <div class="timeline-head"><h3>Technical Support Engineer</h3><span class="timeline-date">~2.5 Years</span></div>
+      <p class="timeline-org">Ecaps</p>
+      <p>Managed <strong class="white">Kaspersky EDR</strong> deployment and tuning across a large endpoint fleet, ran <strong class="white">patch management</strong> cycles to close vulnerability windows, and administered <strong class="white">Microsoft 365 security</strong> controls including identity and threat protection policies.</p>
+    </div></div>
   </div>
 </section>
 
@@ -205,28 +143,11 @@
 <section class="section section-alt" id="certifications">
   <p class="section-cmd">$ cat certifications.log</p>
   <h2 class="section-title"><span class="red">Education</span> &amp; Certifications</h2>
-
   <div class="cert-grid">
-    <div class="cert-card">
-      <span class="cert-tag">OFFENSIVE</span>
-      <h3>CEH v11</h3>
-      <p>Certified Ethical Hacker — foundations of penetration testing, VAPT methodology, and adversary tradecraft.</p>
-    </div>
-    <div class="cert-card">
-      <span class="cert-tag">IDENTITY</span>
-      <h3>SC-300</h3>
-      <p>Microsoft Identity &amp; Access Administrator — Azure AD / Entra ID security, IAM, and access governance.</p>
-    </div>
-    <div class="cert-card">
-      <span class="cert-tag">FOUNDATION</span>
-      <h3>SC-900</h3>
-      <p>Microsoft Security, Compliance &amp; Identity Fundamentals — cross-platform security concepts.</p>
-    </div>
-    <div class="cert-card">
-      <span class="cert-tag">DEFENSIVE</span>
-      <h3>Kaspersky Next EDR</h3>
-      <p>Endpoint Detection &amp; Response — deployment, policy tuning, and threat response operations.</p>
-    </div>
+    <div class="cert-card"><span class="cert-tag">OFFENSIVE</span><h3>CEH v11</h3><p>Certified Ethical Hacker — foundations of penetration testing, VAPT methodology, and adversary tradecraft.</p></div>
+    <div class="cert-card"><span class="cert-tag">IDENTITY</span><h3>SC-300</h3><p>Microsoft Identity &amp; Access Administrator — Azure AD / Entra ID security, IAM, and access governance.</p></div>
+    <div class="cert-card"><span class="cert-tag">FOUNDATION</span><h3>SC-900</h3><p>Microsoft Security, Compliance &amp; Identity Fundamentals — cross-platform security concepts.</p></div>
+    <div class="cert-card"><span class="cert-tag">DEFENSIVE</span><h3>Kaspersky Next EDR</h3><p>Endpoint Detection &amp; Response — deployment, policy tuning, and threat response operations.</p></div>
   </div>
 </section>
 
@@ -235,21 +156,9 @@
   <p class="section-cmd">$ man mentorship</p>
   <h2 class="section-title"><span class="red">Freelance</span> &amp; Career Mentoring</h2>
   <div class="freelance-grid">
-    <div class="freelance-card">
-      <h3>Security Consulting</h3>
-      <p>EDR deployment, endpoint hardening, patch management strategy, and M365 security reviews for small
-      and mid-sized teams.</p>
-    </div>
-    <div class="freelance-card">
-      <h3>Certification Coaching</h3>
-      <p>1:1 guidance for CEH, SC-300, SC-900, and EDR-focused certifications — study plans, lab practice,
-      and exam strategy.</p>
-    </div>
-    <div class="freelance-card">
-      <h3>Career Guidance</h3>
-      <p>Helping IT support professionals transition into security roles — resume review, interview prep,
-      and skill-gap roadmaps.</p>
-    </div>
+    <div class="freelance-card"><h3>Security Consulting</h3><p>EDR deployment, endpoint hardening, patch management strategy, and M365 security reviews for small and mid-sized teams.</p></div>
+    <div class="freelance-card"><h3>Certification Coaching</h3><p>1:1 guidance for CEH, SC-300, SC-900, and EDR-focused certifications — study plans, lab practice, and exam strategy.</p></div>
+    <div class="freelance-card"><h3>Career Guidance</h3><p>Helping IT support professionals transition into security roles — resume review, interview prep, and skill-gap roadmaps.</p></div>
   </div>
 </section>
 
@@ -258,20 +167,10 @@
   <p class="section-cmd">$ ssh venkatesh@network</p>
   <h2 class="section-title"><span class="red">Establish</span> Connection</h2>
   <p class="contact-sub">Open to freelance security work, mentoring requests, and full-time opportunities.</p>
-
   <div class="contact-grid">
-    <a href="mailto:youremail@example.com" class="contact-card">
-      <span class="contact-label">EMAIL</span>
-      <span class="contact-value">thevenkatesh.in@gmail.com</span>
-    </a>
-    <a href="https://www.linkedin.com/in/thevenkatesh" target="_blank" rel="noopener" class="contact-card">
-      <span class="contact-label">LINKEDIN</span>
-      <span class="contact-value">Connect Now</span>
-    </a>
-    <a href="https://www.credly.com/users/thevenkatesh" target="_blank" rel="noopener" class="contact-card">
-  <span class="contact-label">CREDLY</span>
-  <span class="contact-value">View Badges</span>
-</a>
+    <a href="mailto:youremail@example.com" class="contact-card"><span class="contact-label">EMAIL</span><span class="contact-value">thevenkatesh.in@gmail.com</span></a>
+    <a href="https://www.linkedin.com/in/thevenkatesh" target="_blank" rel="noopener" class="contact-card"><span class="contact-label">LINKEDIN</span><span class="contact-value">Connect Now</span></a>
+    <a href="https://www.credly.com/users/thevenkatesh" target="_blank" rel="noopener" class="contact-card"><span class="contact-label">CREDLY</span><span class="contact-value">View Badges</span></a>
   </div>
 </section>
 
