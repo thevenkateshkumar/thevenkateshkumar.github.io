@@ -1,0 +1,6 @@
+{
+  "name": "theVenkatesh — 3D Security Portfolio",
+  "description": "Interactive 3D security engineering portfolio of Venkatesh Kumar — EDR & SOC Operations, VAPT, Cloud Security (AWS & Azure), and Endpoint Defense.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

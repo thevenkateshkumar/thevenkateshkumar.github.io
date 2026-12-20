@@ -1,129 +1,35 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Venkatesh Kumar | Cloud Security & M365 Automation Consultant</title>
-<meta name="description" content="Portfolio of Venkatesh Kumar — Cloud Security & M365 Automation Consultant specializing in Entra ID, Defender, Intune, EDR/XDR, and PowerShell/Graph API automation. SC-100, SC-300, CEH v11, Fortinet, AWS certified.">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-<link rel="stylesheet" href="style.css">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22 fill=%22%23ff003c%22>&gt;</text></svg>">
-</head>
-<body>
-
-<div class="crt-overlay" aria-hidden="true"></div>
-
-<!-- ================= NAV ================= -->
-<header class="nav" id="top">
-  <div class="nav-inner">
-    <a href="#top" class="logo"><span class="logo-red">the</span><span class="logo-white">Venkatesh</span><span class="cursor-blink">_</span></a>
-    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
-    <nav class="nav-links" id="navLinks">
-      <a href="#about" data-cmd="whoami">about</a>
-      <a href="#skills" data-cmd="ls">skills</a>
-      <a href="#experience" data-cmd="history">experience</a>
-      <a href="#projects" data-cmd="ls">projects</a>
-      <a href="#certifications" data-cmd="cat">certs</a>
-      <a href="#freelance" data-cmd="man">freelance</a>
-      <a href="#contact" data-cmd="ssh">contact</a>
-    </nav>
-  </div>
-</header>
-
-<!-- ================= HERO (globe) ================= -->
-<section class="hero" id="hero">
-  <div class="hero-bg" aria-hidden="true"></div>
-  <div class="hero-inner">
-    <div class="hero-content">
-      <p class="term-line"><span class="prompt">root@venkatesh:~$</span> <span id="typedLine" class="typed"></span><span class="cursor-blink">_</span></p>
-      <h1 class="hero-title">
-        <span class="hero-title-red">CLOUD SECURITY</span>
-        <span class="hero-title-white">&amp; M365 AUTOMATION</span>
-      </h1>
-      <p class="hero-sub">Microsoft 365 Security / Entra ID / Defender / Intune / EDR-XDR / PowerShell &amp; Graph API Automation</p>
-      <div class="hero-tags">
-        <span class="tag">SC-100</span>
-        <span class="tag">M365 Admin Expert</span>
-        <span class="tag">SC-300</span>
-        <span class="tag">CEH v11</span>
-        <span class="tag">Fortinet FCA</span>
-      </div>
-      <div class="hero-cta">
-        <a href="#contact" class="btn btn-solid">Get In Touch</a>
-        <a href="#experience" class="btn btn-outline">View Experience</a>
-      </div>
-    </div>
-    <div class="globe-wrap">
-      <canvas id="globe" aria-label="Rotating globe. Drag left or right to spin it."></canvas>
-      <p class="globe-hint">drag to rotate</p>
-    </div>
-  </div>
-</section>
-
-<main>
-
-<!-- ================= ABOUT ================= -->
-<section class="section" id="about">
-  <p class="section-cmd">$ whoami</p>
-  <div class="about-grid">
-    <div class="about-portrait-wrap">
-      <div class="about-portrait">
-        <img src="assets/portrait.jpg" alt="Portrait of Venkatesh Kumar" id="portraitImg">
-        <div class="portrait-fallback" id="portraitFallback" aria-hidden="true">PHOTO<br>4:3</div>
-      </div>
-      <div class="portrait-frame-tag">/home/venkatesh/id_photo.jpg</div>
-    </div>
-    <div class="about-text">
-      <h2 class="section-title"><span class="red">About</span> Me</h2>
-      <p>I'm Venkatesh Kumar, a Cloud Security and Microsoft 365 Automation Consultant based in Coimbatore, India. I have close to <strong class="white">4 years</strong> of hands-on experience across cybersecurity operations, endpoint security, identity and access management, and enterprise infrastructure, including critical healthcare environments.</p>
-      <p>My focus is <strong class="white">Microsoft 365 security</strong>: Entra ID, Conditional Access, Defender and Intune, plus automation with <strong class="white">PowerShell and the Microsoft Graph API</strong>. I also build tools, like my MedShield-CIS Hardening Suite, which audits M365 and Active Directory against CIS controls.</p>
-      <p>I'm open to freelance projects and remote consulting, and I help people with their careers and certifications.</p>
-      <div class="about-stats">
-        <div class="stat"><span class="stat-num">3Y 11M</span><span class="stat-label">Active experience</span></div>
-        <div class="stat"><span class="stat-num">12,500+</span><span class="stat-label">Endpoints secured with EDR/XDR</span></div>
-        <div class="stat"><span class="stat-num">92%</span><span class="stat-label">Microsoft Secure Score reached</span></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= SKILLS ================= -->
-<section class="section section-alt" id="skills">
-  <p class="section-cmd">$ ls -la /skills/</p>
-  <h2 class="section-title"><span class="red">Technical</span> Arsenal</h2>
-  <div class="skills-grid">
-    <div class="skill-card">
-      <h3 class="skill-cat">Cloud &amp; M365 Security</h3>
-      <ul>
-        <li>Microsoft 365 Security</li>
-        <li>Microsoft Defender</li>
-        <li>Microsoft Intune (MDM/MAM)</li>
-        <li>Entra ID: RBAC, Conditional Access</li>
-        <li>SharePoint &amp; Teams Security</li>
-      </ul>
-    </div>
-    <div class="skill-card">
-      <h3 class="skill-cat">Security Automation</h3>
-      <ul>
-        <li>PowerShell</li>
-        <li>Microsoft Graph API</li>
-        <li>CIS Benchmark Hardening</li>
-        <li>Python</li>
-      </ul>
-    </div>
-    <div class="skill-card">
-      <h3 class="skill-cat">Endpoint &amp; Network Defense</h3>
-      <ul>
-        <li>Kaspersky Next EDR/XDR</li>
-        <li>Fortinet Cybersecurity</li>
-        <li>Threat Monitoring &amp; Remediation</li>
-        <li>Vulnerability &amp; Patch Management</li>
-        <li>LAN/WAN Hardening</li>
-      </ul>
-    </div>
+<!doctype html>
+<html lang="en" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>theVenkatesh — 3D Security Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio of Venkatesh Kumar — Cloud Security & M365 Consultant specializing in Microsoft 365, Entra ID, Defender, Intune, Kaspersky Next EDR/XDR, and endpoint defense."
+    />
+    <meta property="og:title" content="theVenkatesh — 3D Security Portfolio" />
+    <meta
+      property="og:description"
+      content="Portfolio of Venkatesh Kumar — Cloud Security & M365 Consultant specializing in Microsoft 365, Entra ID, Defender, Intune, Kaspersky Next EDR/XDR, and endpoint defense."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='12' fill='%230A0B0E'/><path d='M32 10 L50 18 V33 C50 44 42 52 32 56 C22 52 14 44 14 33 V18 Z' fill='none' stroke='%23E11D48' stroke-width='4'/><circle cx='32' cy='32' r='6' fill='%23F1F5F9'/></svg>"
+    />
+    <script type="module" crossorigin src="/assets/index-BAugrOsi.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BjMzwa2V.css">
+  </head>
+  <body class="bg-[#0A0B0E] text-[#F1F5F9] antialiased selection:bg-[#E11D48]/30 selection:text-white">
+    <div id="root"></div>
+  </body>
+</html>
